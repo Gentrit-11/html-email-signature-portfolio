@@ -1,0 +1,9 @@
+# Place hosted logo and icon image files here.
+#
+# In production, image assets should be uploaded to a CDN
+# and referenced via absolute public URLs in index.html.
+#
+# Example files for this project:
+#   logo.png          — NOVA GROUP company logo (80×80px recommended)
+#   icon-linkedin.png — LinkedIn icon (30×30px)
+#   icon-x.png        — X (Twitter) icon (30×30px)

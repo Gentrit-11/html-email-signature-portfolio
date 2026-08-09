@@ -1,0 +1,338 @@
+/* ============================================================
+   HTML Email Developer Portfolio — style.css
+   Gentrit Sheremetaj
+   ============================================================ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --navy:       #0D1B2A;
+  --navy-mid:   #1A2A3D;
+  --blue:       #1A56DB;
+  --blue-light: #3B82F6;
+  --white:      #FFFFFF;
+  --off-white:  #F8FAFC;
+  --gray-100:   #F1F5F9;
+  --gray-300:   #CBD5E1;
+  --gray-400:   #94A3B8;
+  --gray-500:   #64748B;
+  --gray-700:   #334155;
+  --gray-900:   #0F172A;
+  --border:     #E2E8F0;
+  --radius:     4px;
+  --radius-lg:  8px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--gray-700);
+  background-color: var(--gray-100);
+}
+
+/* ============================================================
+   HEADER / HERO
+   ============================================================ */
+
+.site-header {
+  background-color: var(--navy);
+  color: var(--white);
+  padding: 72px 24px 64px;
+  text-align: center;
+  border-bottom: 3px solid var(--blue);
+}
+
+.header-label {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--blue-light);
+  margin-bottom: 20px;
+}
+
+.site-header h1 {
+  font-size: clamp(26px, 5vw, 44px);
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+  margin-bottom: 10px;
+}
+
+.header-subtitle {
+  font-size: clamp(13px, 2vw, 16px);
+  color: var(--blue-light);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.header-author {
+  font-size: 14px;
+  color: #8FA8C8;
+  margin-bottom: 28px;
+  letter-spacing: 0.04em;
+}
+
+.header-rule {
+  width: 40px;
+  height: 2px;
+  background-color: var(--blue);
+  border: none;
+  margin: 0 auto 28px;
+}
+
+.header-description {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 15px;
+  color: #8FA8C8;
+  line-height: 1.8;
+}
+
+/* ============================================================
+   MAIN CONTENT WRAPPER
+   ============================================================ */
+
+.site-main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+}
+
+/* ============================================================
+   SECTION HEADERS
+   ============================================================ */
+
+.section-header {
+  text-align: center;
+  padding: 64px 0 48px;
+}
+
+.section-label {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 12px;
+}
+
+.section-header h2 {
+  font-size: clamp(20px, 3vw, 28px);
+  font-weight: 700;
+  color: var(--navy);
+  letter-spacing: -0.01em;
+}
+
+/* ============================================================
+   PROJECT GRID
+   ============================================================ */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--blue);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.18s ease, transform 0.18s ease;
+}
+
+.project-card:hover {
+  box-shadow: 0 8px 28px rgba(13, 27, 42, 0.10);
+  transform: translateY(-2px);
+}
+
+.card-body {
+  padding: 28px 28px 24px;
+  flex: 1;
+}
+
+.card-number {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--blue);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--navy);
+  letter-spacing: 0.01em;
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+
+.card-description {
+  font-size: 13px;
+  color: var(--gray-500);
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.card-category {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gray-400);
+  background-color: var(--gray-100);
+  border: 1px solid var(--border);
+  padding: 4px 10px;
+}
+
+.card-footer {
+  padding: 0 28px 28px;
+}
+
+.btn-view {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--white);
+  background-color: var(--blue);
+  text-decoration: none;
+  padding: 11px 22px;
+  border-radius: var(--radius);
+  transition: background-color 0.15s ease;
+}
+
+.btn-view:hover {
+  background-color: #1446b8;
+}
+
+/* ============================================================
+   SKILLS SECTION
+   ============================================================ */
+
+.skills-section {
+  background-color: var(--navy);
+  padding: 64px 24px;
+  margin-top: 64px;
+}
+
+.skills-section .section-header {
+  padding-top: 0;
+  padding-bottom: 40px;
+}
+
+.skills-section .section-label {
+  color: var(--blue-light);
+}
+
+.skills-section .section-header h2 {
+  color: var(--white);
+}
+
+.skills-grid {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.skill-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 13px 16px;
+}
+
+.skill-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--blue-light);
+  flex-shrink: 0;
+}
+
+.skill-item span {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #8FA8C8;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+.site-footer {
+  background-color: var(--gray-900);
+  color: var(--gray-400);
+  text-align: center;
+  padding: 36px 24px;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+
+.site-footer a {
+  color: var(--blue-light);
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+.footer-name {
+  color: var(--white);
+  font-weight: 600;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 640px) {
+  .site-header {
+    padding: 48px 20px 44px;
+  }
+
+  .section-header {
+    padding: 48px 0 36px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 400px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
